@@ -1,0 +1,6 @@
+$env:VcpkgRoot = "C:\vcpkg"
+cd "c:\Users\Jhon Hektor\Desktop\OTBASE MOUNT\forgottenserver-downgrade-1.7-8.60-ServerID-XML-full"
+& "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\MSBuild.exe" vc17\theforgottenserver.sln /p:Configuration=Release /p:Platform=x64
+
+
+& "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\MSBuild.exe" vc17\theforgottenserver.sln /p:Configuration=Release /p:Platform=x64 /t:Rebuild

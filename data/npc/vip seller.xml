@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Guerreiro do SUBMUNDO" script="default.lua" walkinterval="200" floorchange="0" emblem="3">
+	<health now="100" max="100"/>
+	<look type="134" head="114" body="114" legs="114" feet="113" addons="3"/>
+	<parameters>
+		<parameter key="module_shop" value="1"/>
+		<parameter key="shop_buyable" value="Classic Bow,8855,1000000;Elemental Wand,2433,5000000;basic star,7366,1000000;basic staff,7409,1000000;Elemental Arrow,2352,3000000;Mystic Magic Protection,10224,5000000;Classic Axe,8925,1000000;Classic Sword,2408,1000000;Classic Club,7450,1000000;"/>
+	</parameters>
+</npc>

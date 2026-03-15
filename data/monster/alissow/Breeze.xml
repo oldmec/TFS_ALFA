@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Zabulom" nameDescription="Zabulom" race="fire" experience="20000" speed="800" manacost="0">
+<health now="25000" max="25000"/>
+<look type="12" head="120" body="128" legs="121" feet="111" corpse="6068"/>
+<targetchange interval="5000" chance="8"/>
+<strategy attack="80" defense="20"/>
+
+<flags>
+	<flag summonable="0"/>
+	<flag attackable="1"/>
+	<flag hostile="1"/>
+	<flag illusionable="0"/>
+	<flag convinceable="0"/>
+	<flag pushable="0"/>
+	<flag canpushitems="1"/>
+	<flag canpushcreatures="1"/>
+	<flag targetdistance="1"/>
+	<flag staticattack="85"/>
+	<flag runonhealth="0"/>
+</flags>
+
+<attacks>
+    <attack name="melee" interval="2000" skill="120" attack="135"/>
+    <attack name="fire" interval="1000" chance="10" length="7" spread="0" min="-50" max="-1000">
+        <attribute key="areaEffect" value="explosion"/>
+    </attack>
+</attacks>
+
+<defenses armor="35" defense="45"/>
+
+<elements>
+    <element icePercent="-10"/>
+    <element energyPercent="35"/>
+    <element deathPercent="-12"/>
+</elements>
+
+<immunities>
+	<immunity fire="1"/>
+</immunities>
+
+<voices interval="5000" chance="10">
+	<voice sentence="Fracote! Fracote!" yell="1"/>
+</voices>
+
+<loot>
+	<item id="2152" countmax="6" chance1="80000" chancemax="10000"/><!--Platinum -->
+	<item id="2514" chance="500"/><!--mastermind shield -->
+	<item id="2470" chance="855"/><!--Golden Legs -->
+	<item id="2498" chance="700"/><!-- royal helmet -->
+</loot>
+</monster>
+

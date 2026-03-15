@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Abobora Demoniaca" nameDescription="a abobora demoniaca" race="fire" experience="17800" speed="480" manacost="0">
+	<health now="25500" max="25500"/>
+	<look type="292" corpse="5995"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="40"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1000" min="-500" max="-700"/>
+		<attack name="manadrain" interval="1000" chance="23" range="7" min="-1000" max="-1300"/>
+		<attack name="fire" interval="1000" chance="21" range="7" radius="7" target="1" min="-1500" max="-1650">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="firefield" interval="1000" chance="15" range="7" radius="1" target="1">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="energy" interval="1000" chance="19" length="8" spread="0" min="-1200" max="-1660">
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="55">
+		<defense name="healing" interval="1000" chance="15" min="90" max="200">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="speed" interval="1000" chance="15" speedchange="200" duration="20000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="100"/>
+		<element physicalPercent="25"/>
+		<element earthPercent="20"/>
+		<element energyPercent="20"/>
+		<element deathPercent="20"/>
+		<element icePercent="-25"/>
+		<element holyPercent="-10"/>
+	</elements>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="fire elemental" interval="4000" chance="10" max="2"/>
+	</summons>
+	<voices interval="5000" chance="100">
+		<voice sentence="MUHAHAHAHA!" yell="1"/>
+		<voice sentence="I SMELL FEEEEEAAAR!" yell="1"/>
+		<voice sentence="CHAMEK ATH UTHUL ARAK!" yell="1"/>
+		<voice sentence="Your resistance is futile!"/>
+		<voice sentence="Your soul will be mine!" yell="0"/>
+</voices>
+	<loot>
+    <item id="2470" chance="9509" /><!-- golden legs -->
+    <item id="8868" chance="10" /><!-- velvet mantle -->
+    <item id="2542" chance="10" /><!-- tempest shield -->
+    <item id="7418" chance="8197" /><!-- nightmare blade -->
+    <item id="2520" chance="1500" /><!-- demon shield -->
+    <item id="7407" chance="220" /><!-- haunted blade -->
+</loot>
+</monster>
